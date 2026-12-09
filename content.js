@@ -127,7 +127,7 @@ window.SITE = {
       "meta": "Vertical Short Film",
       "video": {
         "type": "vimeo",
-        "id": "https://vimeo.com/1208924887",
+        "id": "1208924887",
         "poster": "img-20261003-19115078-mxg2griv.jpg"
       },
       "text": "I made it in the month of October, 2024 for my sister's vertical short film (or reel) competition of Roctober fest organised by Rockvale Academy of Kalimpong. Later on in 2025, I screened it digitally during a discussion surrounding the initial thought of mental health awareness campaign and the response was overwhelming as it was highly praised in Leo and lion's fraternity for it's atmosphere, vibe, storytelling and shock value"
