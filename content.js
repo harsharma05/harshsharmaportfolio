@@ -2,7 +2,7 @@
 window.SITE = {
   "name": "Harsh Sharma",
   "role": "Filmmaker",
-  "tagline": "I write, direct and shoot stories from the hills of Kalimpong. Next stop: narrative features.",
+  "tagline": "I write, direct and shoot stories. I moved from the hills of Kalimpong to the city streets of Kolkata and my next stop is narrative features.",
   "nav": [
     [
       "Films",
@@ -49,7 +49,7 @@ window.SITE = {
       "video": {
         "type": "youtube",
         "id": "0ianN95q-N4",
-        "poster": "struggle-for-existence-poster--mwo01czd.jpg"
+        "poster": "9-20260731-050246-0008-mxg2bdvt.jpg"
       },
       "badge": "Winner · Amader International Short Film Festival",
       "text": "I never thought I could pull this miracle off until this film. It arrived as one idea, and making it taught everyone involved something. I never imagined it would bring glory. It will always hold a special place for me as my first step into professional filmmaking.",
@@ -121,6 +121,16 @@ window.SITE = {
         "poster": ""
       },
       "text": "Behind the camera or in front of it, for the love of art and creativity I will do anything."
+    },
+    {
+      "title": "Unseen Brother - in a mysterious state of mind",
+      "meta": "Vertical Short Film",
+      "video": {
+        "type": "vimeo",
+        "id": "https://vimeo.com/1208924887",
+        "poster": "img-20261003-19115078-mxg2griv.jpg"
+      },
+      "text": "I made it in the month of October, 2024 for my sister's vertical short film (or reel) competition of Roctober fest organised by Rockvale Academy of Kalimpong. Later on in 2025, I screened it digitally during a discussion surrounding the initial thought of mental health awareness campaign and the response was overwhelming as it was highly praised in Leo and lion's fraternity for it's atmosphere, vibe, storytelling and shock value"
     }
   ],
   "stills": [
